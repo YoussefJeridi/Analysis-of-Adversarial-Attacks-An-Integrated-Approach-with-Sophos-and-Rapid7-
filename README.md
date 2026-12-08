@@ -1,0 +1,2 @@
+# Analysis-of-Adversarial-Attacks-An-Integrated-Approach-with-Sophos-and-Rapid7-
+Analysis of Adversarial Attacks: An Integrated Approach with Sophos and Rapid7  This project studies the security of machine learning systems built with TensorFlow. It focuses on adversarial attacks, where small changes to input data mislead a model. Known TensorFlow vulnerabilities are collected from GitHub Security Advisories. T
